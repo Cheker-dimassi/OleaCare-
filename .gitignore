@@ -1,0 +1,27 @@
+.builder/config/data.json
+
+# dependencies
+node_modules/
+
+# environments
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+oleacare-backend/.env
+oleacare-frontend/.env
+
+# databases
+*.sqlite
+oleacare-backend/oleacare-dev.sqlite
+oleacare-backend/oleacare-dev.sqlite-journal
+
+# build outputs
+dist/
+build/
+oleacare-frontend/dist/
+
+# misc
+.DS_Store
+Thumbs.db
